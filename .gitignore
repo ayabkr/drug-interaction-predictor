@@ -1,0 +1,6 @@
+*.pkl
+*.csv
+.DS_Store
+*.pth
+*.pt
+*.model
